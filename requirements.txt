@@ -1,0 +1,7 @@
+torch>=2.0
+torch-geometric
+matplotlib
+scikit-learn
+networkx
+numpy
+scipy
