@@ -262,8 +262,8 @@ from collections import defaultdict
 def main():
 
     # === Configuration ===
-    graph_folder = "gnn_graphs_normal"
-    force_folder = "training_data_force_disp_filtered_p5p95_both"
+    graph_folder = "gnn_graphs_normal_toy"
+    force_folder = "training_data_force_disp_toy"
     use_augmentation = True  # Toggle to enable/disable data augmentation
     max_epochs = 800
     batch_size = 64
@@ -368,3 +368,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+
