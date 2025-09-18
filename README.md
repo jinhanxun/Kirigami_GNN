@@ -120,8 +120,8 @@ figures_GNN_random/epoch_0050/sample_1.png
 If you use this code, please cite the repository:
 ```
 @misc{KirigamiGNN2025,
-  author = {Jin, Hanxun},
-  title = {Kirigami Graph Neural Network (GNNv2)},
+  author = {XXXXXXXXX},
+  title = {XXXXXXX},
   year = {2025},
   howpublished = {\url{https://github.com/<your-username>/<repo-name>}}
 }
