@@ -20,9 +20,8 @@ The code is written in **PyTorch Geometric** and processes paired datasets of mi
 .
 ├── GNNv2.py                   # Main training + model code
 ├── requirements.txt           # Python dependencies
-├── prepare_data.sh            # Script to download and unzip dataset
-├── data/                      # Dataset will be placed here
-├── figures_GNN_random/        # Auto-generated prediction plots (created during training)
+├── figures_GNN_random_toy/    # Toy Training data for microstructure   
+├── training_data_force_disp_toy/    # Toy Training data for curves     
 ├── training_loss_GNN_real.txt # Training/test loss log (created during training)
 └── kirigami_gnn_real.pth      # Trained model checkpoint (created after training)
 ```
@@ -47,7 +46,7 @@ pip install -r requirements.txt
 ---
 
 ## 📥 Download Dataset
-We provide a **toy dataset** with 3 sample graphs and force–displacement curves for testing.  
+We provide a **toy dataset** with 10 sample graphs and force–displacement curves for testing.  
 You can download and prepare the dataset in one step:
 
 ```bash
@@ -57,11 +56,11 @@ bash prepare_data.sh
 This will download `kirigami_dataset.zip`, unzip it, and place it into:
 ```
 data/
-├── gnn_graphs_normal/
+├── gnn_graphs_normal_toy/
 │   ├── sample1.json
 │   ├── sample2.json
 │   ├── sample3.json
-├── training_data_force_disp_filtered_p5p95_both/
+├── training_data_force_disp_filtered_toy/
     ├── sample1.json
     ├── sample2.json
     ├── sample3.json
