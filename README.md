@@ -112,6 +112,6 @@ If you use this code, please cite the repository:
   author = {XXXXXXXXX},
   title = {XXXXXXX},
   year = {2025},
-  howpublished = {\url{https://github.com/<your-username>/<repo-name>}}
+  howpublished = {\url{XXXXXX}}
 }
 ```
