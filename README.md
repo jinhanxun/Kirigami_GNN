@@ -29,16 +29,6 @@ The code is written in **PyTorch Geometric** and processes paired datasets of mi
 
 ---
 
-## ⚙️ Installation
-Clone this repository and install dependencies:
-```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
-pip install -r requirements.txt
-```
-
----
-
 ## 📦 Requirements
 - Python ≥ 3.9  
 - torch ≥ 2.0  
